@@ -1,0 +1,14 @@
+C:\Users\USUARIO\Downloads\u202224602\u202224602\Matricula\obj\Debug\net9.0\Matricula.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USUARIO\Downloads\u202224602\u202224602\Matricula\obj\Debug\net9.0\Matricula.AssemblyInfoInputs.cache
+C:\Users\USUARIO\Downloads\u202224602\u202224602\Matricula\obj\Debug\net9.0\Matricula.AssemblyInfo.cs
+C:\Users\USUARIO\Downloads\u202224602\u202224602\Matricula\obj\Debug\net9.0\Matricula.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\Downloads\u202224602\u202224602\Matricula\bin\Debug\net9.0\Matricula.exe
+C:\Users\USUARIO\Downloads\u202224602\u202224602\Matricula\bin\Debug\net9.0\Matricula.deps.json
+C:\Users\USUARIO\Downloads\u202224602\u202224602\Matricula\bin\Debug\net9.0\Matricula.runtimeconfig.json
+C:\Users\USUARIO\Downloads\u202224602\u202224602\Matricula\bin\Debug\net9.0\Matricula.dll
+C:\Users\USUARIO\Downloads\u202224602\u202224602\Matricula\bin\Debug\net9.0\Matricula.pdb
+C:\Users\USUARIO\Downloads\u202224602\u202224602\Matricula\obj\Debug\net9.0\Matricula.dll
+C:\Users\USUARIO\Downloads\u202224602\u202224602\Matricula\obj\Debug\net9.0\refint\Matricula.dll
+C:\Users\USUARIO\Downloads\u202224602\u202224602\Matricula\obj\Debug\net9.0\Matricula.pdb
+C:\Users\USUARIO\Downloads\u202224602\u202224602\Matricula\obj\Debug\net9.0\Matricula.genruntimeconfig.cache
+C:\Users\USUARIO\Downloads\u202224602\u202224602\Matricula\obj\Debug\net9.0\ref\Matricula.dll

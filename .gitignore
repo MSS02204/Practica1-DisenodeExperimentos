@@ -1,0 +1,36 @@
+# Build results
+bin/
+obj/
+.vs/
+.vscode/
+
+# IDE
+.rider/
+.idea/
+*.user
+*.DotSettings
+*.DotSettings.user
+
+# Visual Studio cache/options
+.vs/
+
+# NUnit
+TestResults/
+
+# Build results and logs
+*.log
+*.binlog
+
+# File-based project format
+*.iws
+*.iml
+*.config
+
+# Misc
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+packages/
+
