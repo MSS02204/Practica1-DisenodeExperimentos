@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Matricula.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3e221ec93d0d0ff06f58671d6f34b999b02fee34")]
 [assembly: System.Reflection.AssemblyProductAttribute("Matricula.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Matricula.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
